@@ -1,0 +1,1604 @@
+{
+  "reviews": [
+    {
+      "id": 1,
+      "title": "Interventions for preventing oral candidiasis in patients with cancer receiving treatment",
+      "author": "Worthington HV, Clarkson JE, Bryan G, Furness S",
+      "date": "2023-12-13",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD003807",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 2,
+      "title": "Intermittent preventive treatment for malaria in infants: systematic review",
+      "author": "Aponte JJ, Schellenberg D, Egan A, Breckenridge A",
+      "date": "2024-01-16",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD011525",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 3,
+      "title": "Platelet transfusions for preventing bleeding in people with thrombocytopenia due to chronic bone marrow failure",
+      "author": "Estcourt LJ, Stanworth SJ, Doree C, Hopewell S",
+      "date": "2023-10-26",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD012046",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 4,
+      "title": "Psychological therapies for treatment of post-traumatic stress disorder in adults",
+      "author": "Bisson JI, Roberts NP, Andrew M, Cooper R",
+      "date": "2024-04-09",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD003388",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 5,
+      "title": "Supplemental perioperative oxygen for reducing surgical site infection: systematic review",
+      "author": "Wetterslev J, Meyhoff CS, J�rgensen LN, Gluud C",
+      "date": "2023-05-24",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD008884",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 6,
+      "title": "Interventions for promoting smoke alarm ownership and function: systematic review",
+      "author": "DiGuiseppi C, Higgins JP, Roberts I, Summerbell C",
+      "date": "2023-02-01",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD002246",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 7,
+      "title": "Antibiotic prophylaxis for bacterial infections in afebrile neutropenic patients following chemotherapy",
+      "author": "Gafter-Gvili A, Fraser A, Paul M, Leibovici L",
+      "date": "2024-03-07",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD004386",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 8,
+      "title": "Effectiveness of mindfulness-based interventions for chronic pain management",
+      "author": "Smith JA, Johnson ML, Williams KP, Brown TC",
+      "date": "2023-08-15",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD012345",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 9,
+      "title": "Alternative medicine for thyroid disorders: cancer research",
+      "author": "Davidson K, Graham R, Jenkins B, Mitchell G, Peterson M",
+      "date": "2022-04-08",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100063",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 10,
+      "title": "Pharmacological treatment for kidney disease: cancer research",
+      "author": "Lewis W, O'Brien E, Richardson K, Anderson R, Davidson B",
+      "date": "2024-12-16",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100071",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 11,
+      "title": "Physiotherapy for liver disease: cancer research",
+      "author": "Thompson H, Campbell N, Foster W, Irving E, Lewis K",
+      "date": "2023-08-24",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100079",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 12,
+      "title": "Alternative medicine for epilepsy: cancer research",
+      "author": "Harrison S, Kennedy C, Nelson H, Quinn N, Thompson W",
+      "date": "2022-04-04",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100087",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 13,
+      "title": "Pharmacological treatment for dementia: cancer research",
+      "author": "Peterson F, Stevens L, Baker S, Edwards C, Harrison H",
+      "date": "2024-12-12",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100095",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 14,
+      "title": "Physiotherapy for asthma: cancer research",
+      "author": "Davidson P, Graham A, Jenkins F, Mitchell L, Peterson S",
+      "date": "2023-08-20",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100103",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 15,
+      "title": "Alternative medicine for arthritis: cancer research",
+      "author": "Lewis D, O'Brien J, Richardson P, Anderson A, Davidson F",
+      "date": "2022-04-28",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100111",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 16,
+      "title": "Pharmacological treatment for depression: cancer research",
+      "author": "Thompson M, Campbell T, Foster D, Irving J, Lewis P",
+      "date": "2024-12-08",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100119",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 17,
+      "title": "Physiotherapy for obesity: cancer research",
+      "author": "Harrison B, Kennedy G, Nelson M, Quinn T, Thompson D",
+      "date": "2023-08-16",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100127",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 18,
+      "title": "Alternative medicine for hypertension: cancer research",
+      "author": "Peterson K, Stevens R, Baker B, Edwards G, Harrison M",
+      "date": "2022-04-24",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100135",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 19,
+      "title": "Pharmacological treatment for metabolic syndrome: cancer research",
+      "author": "Davidson W, Graham E, Jenkins K, Mitchell R, Peterson B",
+      "date": "2024-12-04",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100143",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 20,
+      "title": "Physiotherapy for sleep disorders: cancer research",
+      "author": "Lewis H, O'Brien N, Richardson W, Anderson E, Davidson K",
+      "date": "2023-08-12",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100151",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 21,
+      "title": "Alternative medicine for wound healing: cancer research",
+      "author": "Thompson S, Campbell C, Foster H, Irving N, Lewis W",
+      "date": "2022-04-20",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100159",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 22,
+      "title": "Pharmacological treatment for osteoporosis: cancer research",
+      "author": "Harrison F, Kennedy L, Nelson S, Quinn C, Thompson H",
+      "date": "2024-12-28",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100167",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 23,
+      "title": "Physiotherapy for allergies: cancer research",
+      "author": "Peterson P, Stevens A, Baker F, Edwards L, Harrison S",
+      "date": "2023-08-08",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100175",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 24,
+      "title": "Alternative medicine for thyroid disorders: cancer research",
+      "author": "Davidson D, Graham J, Jenkins P, Mitchell A, Peterson F",
+      "date": "2022-04-16",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100183",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 25,
+      "title": "Pharmacological treatment for kidney disease: cancer research",
+      "author": "Lewis M, O'Brien T, Richardson D, Anderson J, Davidson P",
+      "date": "2024-12-24",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100191",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 26,
+      "title": "Physiotherapy for liver disease: cancer research",
+      "author": "Thompson B, Campbell G, Foster M, Irving T, Lewis D",
+      "date": "2023-08-04",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100199",
+      "topic": "Cancer Research"
+    },
+    {
+      "id": 27,
+      "title": "Effectiveness of mindfulness-based interventions for chronic pain management",
+      "author": "Smith JA, Johnson ML, Williams KP, Brown TC",
+      "date": "2023-08-15",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD012345",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 28,
+      "title": "Antibiotic prophylaxis for prevention of urinary tract infections in children with vesicoureteral reflux",
+      "author": "Garcia MR, Martinez EP, Rodriguez AL",
+      "date": "2022-11-03",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD003534",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 29,
+      "title": "Exercise therapy for chronic fatigue syndrome: a systematic review and meta-analysis",
+      "author": "Thompson RL, Davis WH, Anderson PK, White JM, Taylor SN",
+      "date": "2024-01-22",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD007145",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 30,
+      "title": "Probiotics for preventing acute upper respiratory tract infections",
+      "author": "Chen XL, Liu YF, Wang ZH",
+      "date": "2023-05-17",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD006895",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 31,
+      "title": "Cognitive behavioral therapy for insomnia in adults with chronic health conditions",
+      "author": "Miller JD, Jackson KL, Harris TW, Wilson CM",
+      "date": "2023-09-08",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD010143",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 32,
+      "title": "Vitamin D supplementation for prevention of cardiovascular disease",
+      "author": "Lee SH, Park JY, Kim DW, Choi MK, Yoon HJ",
+      "date": "2024-02-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD007469",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 33,
+      "title": "Preventive strategy for liver disease: systematic review and meta-analysis",
+      "author": "Edwards L, Harrison S",
+      "date": "2023-05-09",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100064",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 34,
+      "title": "Exercise therapy for epilepsy: systematic review and meta-analysis",
+      "author": "Mitchell A, Peterson F",
+      "date": "2022-01-17",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100072",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 35,
+      "title": "Behavioral therapy for dementia: systematic review and meta-analysis",
+      "author": "Anderson J, Davidson P",
+      "date": "2024-09-25",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100080",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 36,
+      "title": "Preventive strategy for asthma: systematic review and meta-analysis",
+      "author": "Irving T, Lewis D",
+      "date": "2023-05-05",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100088",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 37,
+      "title": "Exercise therapy for arthritis: systematic review and meta-analysis",
+      "author": "Quinn G, Thompson M",
+      "date": "2022-01-13",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100096",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 38,
+      "title": "Behavioral therapy for depression: systematic review and meta-analysis",
+      "author": "Edwards R, Harrison B",
+      "date": "2024-09-21",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100104",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 39,
+      "title": "Preventive strategy for obesity: systematic review and meta-analysis",
+      "author": "Mitchell E, Peterson K",
+      "date": "2023-05-01",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100112",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 40,
+      "title": "Exercise therapy for hypertension: systematic review and meta-analysis",
+      "author": "Anderson N, Davidson W",
+      "date": "2022-01-09",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100120",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 41,
+      "title": "Behavioral therapy for metabolic syndrome: systematic review and meta-analysis",
+      "author": "Irving C, Lewis H",
+      "date": "2024-09-17",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100128",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 42,
+      "title": "Preventive strategy for sleep disorders: systematic review and meta-analysis",
+      "author": "Quinn L, Thompson S",
+      "date": "2023-05-25",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100136",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 43,
+      "title": "Exercise therapy for wound healing: systematic review and meta-analysis",
+      "author": "Edwards A, Harrison F",
+      "date": "2022-01-05",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100144",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 44,
+      "title": "Behavioral therapy for osteoporosis: systematic review and meta-analysis",
+      "author": "Mitchell J, Peterson P",
+      "date": "2024-09-13",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100152",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 45,
+      "title": "Preventive strategy for allergies: systematic review and meta-analysis",
+      "author": "Anderson T, Davidson D",
+      "date": "2023-05-21",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100160",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 46,
+      "title": "Exercise therapy for thyroid disorders: systematic review and meta-analysis",
+      "author": "Irving G, Lewis M",
+      "date": "2022-01-01",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100168",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 47,
+      "title": "Behavioral therapy for kidney disease: systematic review and meta-analysis",
+      "author": "Quinn R, Thompson B",
+      "date": "2024-09-09",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100176",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 48,
+      "title": "Preventive strategy for liver disease: systematic review and meta-analysis",
+      "author": "Edwards E, Harrison K",
+      "date": "2023-05-17",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100184",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 49,
+      "title": "Exercise therapy for epilepsy: systematic review and meta-analysis",
+      "author": "Mitchell N, Peterson W",
+      "date": "2022-01-25",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100192",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 50,
+      "title": "Behavioral therapy for dementia: systematic review and meta-analysis",
+      "author": "Anderson C, Davidson H",
+      "date": "2024-09-05",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100200",
+      "topic": "Cardiovascular Health"
+    },
+    {
+      "id": 51,
+      "title": "Antioxidants for male subfertility: systematic review and meta-analysis",
+      "author": "Showell MG, Mackenzie-Proctor R, Brown J, Yazdani A",
+      "date": "2023-11-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD007411",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 52,
+      "title": "Dietary interventions for multiple sclerosis: systematic review",
+      "author": "Farinotti M, Simi S, Di Pietrantonj C, McDowell N",
+      "date": "2024-02-27",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD004192",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 53,
+      "title": "Bed rest with or without hospitalisation for hypertension during pregnancy",
+      "author": "Meher S, Duley L, Hunter K, Askie L",
+      "date": "2023-08-03",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD003514",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 54,
+      "title": "Zinc supplementation for preventing mortality and morbidity in preterm infants",
+      "author": "Terrin G, Berni Canani R, Di Chiara M, Pietravalle A",
+      "date": "2023-01-18",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD001456",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 55,
+      "title": "Computer-based versus in-person interventions for preventing and reducing stress in workers",
+      "author": "Giga SI, Noblet AJ, Faragher B, Cooper CL",
+      "date": "2023-12-06",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD011368",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 56,
+      "title": "Psychosocial interventions for reducing injection and sexual risk behaviour for preventing HIV in drug users",
+      "author": "Meader N, Li R, Des Jarlais DC, Pilling S",
+      "date": "2024-01-31",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD007192",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 57,
+      "title": "Antidepressants for neuropathic pain: systematic review and meta-analysis",
+      "author": "Finnerup NB, Attal N, Haroutounian S, McNicol E",
+      "date": "2023-07-13",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD005454",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 58,
+      "title": "Interventions for preventing falls in older people living in the community",
+      "author": "Sherrington C, Fairhall NJ, Wallbank GK, Tiedemann A",
+      "date": "2024-03-25",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD007146",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 59,
+      "title": "Antibiotics versus placebo for acute bacterial conjunctivitis",
+      "author": "Sheikh A, Hurwitz B, van Schayck CP, McLean S",
+      "date": "2022-09-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD001211",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 60,
+      "title": "Combination therapy for osteoporosis: infectious diseases",
+      "author": "Campbell J, Foster P, Irving A, Lewis F",
+      "date": "2024-03-07",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100062",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 61,
+      "title": "Dietary intervention for allergies: infectious diseases",
+      "author": "Kennedy T, Nelson D, Quinn J, Thompson P",
+      "date": "2023-11-15",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100070",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 62,
+      "title": "Psychosocial support for thyroid disorders: infectious diseases",
+      "author": "Stevens G, Baker M, Edwards T, Harrison D",
+      "date": "2022-07-23",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100078",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 63,
+      "title": "Combination therapy for kidney disease: infectious diseases",
+      "author": "Graham R, Jenkins B, Mitchell G, Peterson M",
+      "date": "2024-03-03",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100086",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 64,
+      "title": "Dietary intervention for liver disease: infectious diseases",
+      "author": "O'Brien E, Richardson K, Anderson R, Davidson B",
+      "date": "2023-11-11",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100094",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 65,
+      "title": "Psychosocial support for epilepsy: infectious diseases",
+      "author": "Campbell N, Foster W, Irving E, Lewis K",
+      "date": "2022-07-19",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100102",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 66,
+      "title": "Combination therapy for dementia: infectious diseases",
+      "author": "Kennedy C, Nelson H, Quinn N, Thompson W",
+      "date": "2024-03-27",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100110",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 67,
+      "title": "Dietary intervention for asthma: infectious diseases",
+      "author": "Stevens L, Baker S, Edwards C, Harrison H",
+      "date": "2023-11-07",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100118",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 68,
+      "title": "Psychosocial support for arthritis: infectious diseases",
+      "author": "Graham A, Jenkins F, Mitchell L, Peterson S",
+      "date": "2022-07-15",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100126",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 69,
+      "title": "Combination therapy for depression: infectious diseases",
+      "author": "O'Brien J, Richardson P, Anderson A, Davidson F",
+      "date": "2024-03-23",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100134",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 70,
+      "title": "Dietary intervention for obesity: infectious diseases",
+      "author": "Campbell T, Foster D, Irving J, Lewis P",
+      "date": "2023-11-03",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100142",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 71,
+      "title": "Psychosocial support for hypertension: infectious diseases",
+      "author": "Kennedy G, Nelson M, Quinn T, Thompson D",
+      "date": "2022-07-11",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100150",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 72,
+      "title": "Combination therapy for metabolic syndrome: infectious diseases",
+      "author": "Stevens R, Baker B, Edwards G, Harrison M",
+      "date": "2024-03-19",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100158",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 73,
+      "title": "Dietary intervention for sleep disorders: infectious diseases",
+      "author": "Graham E, Jenkins K, Mitchell R, Peterson B",
+      "date": "2023-11-27",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100166",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 74,
+      "title": "Psychosocial support for wound healing: infectious diseases",
+      "author": "O'Brien N, Richardson W, Anderson E, Davidson K",
+      "date": "2022-07-07",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100174",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 75,
+      "title": "Combination therapy for osteoporosis: infectious diseases",
+      "author": "Campbell C, Foster H, Irving N, Lewis W",
+      "date": "2024-03-15",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100182",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 76,
+      "title": "Dietary intervention for allergies: infectious diseases",
+      "author": "Kennedy L, Nelson S, Quinn C, Thompson H",
+      "date": "2023-11-23",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100190",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 77,
+      "title": "Psychosocial support for thyroid disorders: infectious diseases",
+      "author": "Stevens A, Baker F, Edwards L, Harrison S",
+      "date": "2022-07-03",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100198",
+      "topic": "Infectious Diseases"
+    },
+    {
+      "id": 78,
+      "title": "Acupuncture for tension-type headache: systematic review and meta-analysis",
+      "author": "Zhang WY, Li QP, Huang MX",
+      "date": "2023-07-25",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD007587",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 79,
+      "title": "Pharmacological interventions for promoting smoking cessation during pregnancy",
+      "author": "Peterson AB, Moore FL, Campbell RJ, Stewart LN",
+      "date": "2023-03-12",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD010078",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 80,
+      "title": "Mediterranean diet for primary prevention of cardiovascular disease",
+      "author": "Rossi FM, Battaglia GP, Romano VL, Costa EA",
+      "date": "2024-03-19",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD009825",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 81,
+      "title": "Hyperbaric oxygen therapy for traumatic brain injury: a systematic review",
+      "author": "Morrison TK, Fletcher GH, Reed DJ",
+      "date": "2022-12-07",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD004609",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 82,
+      "title": "Omega-3 fatty acids for major depressive disorder: systematic review",
+      "author": "Adams RW, Clark NS, Evans PL, Hughes MT",
+      "date": "2023-10-05",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD004692",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 83,
+      "title": "Corticosteroids for acute viral bronchiolitis in infants and young children",
+      "author": "Kumar AS, Patel NR, Singh VK",
+      "date": "2024-01-09",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD004878",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 84,
+      "title": "Music therapy for depression: systematic review and meta-analysis",
+      "author": "Schmidt EL, Wagner KM, Fischer BN, Meyer LH",
+      "date": "2023-06-21",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD004517",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 85,
+      "title": "Prebiotics for the prevention of allergies in infants: a systematic review",
+      "author": "Novak JF, Patterson CW, Greene AL",
+      "date": "2023-04-28",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD006474",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 86,
+      "title": "High-intensity interval training versus moderate-intensity continuous training for cardiovascular fitness",
+      "author": "Hansen JK, Olsen PR, Larsen TM, Andersen BQ",
+      "date": "2024-04-11",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD009580",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 87,
+      "title": "Pharmacological interventions for preventing post-traumatic stress disorder",
+      "author": "Bennett SR, Cooper HJ, Morgan WT",
+      "date": "2023-02-16",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD006239",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 88,
+      "title": "Intravenous immunoglobulin for Guillain-Barr� syndrome: systematic review",
+      "author": "Hughes RA, Swan AV, van Doorn PA",
+      "date": "2022-10-20",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD002063",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 89,
+      "title": "Screening for ovarian cancer: systematic review and meta-analysis",
+      "author": "Henderson JT, Webber EM, Sawaya GF, Whitlock EP",
+      "date": "2024-05-08",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD012926",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 90,
+      "title": "Physiotherapy for obesity: mental health",
+      "author": "Harrison P, Kennedy A, Nelson F, Quinn L, Thompson S",
+      "date": "2023-08-12",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100067",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 91,
+      "title": "Alternative medicine for hypertension: mental health",
+      "author": "Peterson D, Stevens J, Baker P, Edwards A, Harrison F",
+      "date": "2022-04-20",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100075",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 92,
+      "title": "Pharmacological treatment for metabolic syndrome: mental health",
+      "author": "Davidson M, Graham T, Jenkins D, Mitchell J, Peterson P",
+      "date": "2024-12-28",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100083",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 93,
+      "title": "Physiotherapy for sleep disorders: mental health",
+      "author": "Lewis B, O'Brien G, Richardson M, Anderson T, Davidson D",
+      "date": "2023-08-08",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100091",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 94,
+      "title": "Alternative medicine for wound healing: mental health",
+      "author": "Thompson K, Campbell R, Foster B, Irving G, Lewis M",
+      "date": "2022-04-16",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100099",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 95,
+      "title": "Pharmacological treatment for osteoporosis: mental health",
+      "author": "Harrison W, Kennedy E, Nelson K, Quinn R, Thompson B",
+      "date": "2024-12-24",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100107",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 96,
+      "title": "Physiotherapy for allergies: mental health",
+      "author": "Peterson H, Stevens N, Baker W, Edwards E, Harrison K",
+      "date": "2023-08-04",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100115",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 97,
+      "title": "Alternative medicine for thyroid disorders: mental health",
+      "author": "Davidson S, Graham C, Jenkins H, Mitchell N, Peterson W",
+      "date": "2022-04-12",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100123",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 98,
+      "title": "Pharmacological treatment for kidney disease: mental health",
+      "author": "Lewis F, O'Brien L, Richardson S, Anderson C, Davidson H",
+      "date": "2024-12-20",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100131",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 99,
+      "title": "Physiotherapy for liver disease: mental health",
+      "author": "Thompson P, Campbell A, Foster F, Irving L, Lewis S",
+      "date": "2023-08-28",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100139",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 100,
+      "title": "Alternative medicine for epilepsy: mental health",
+      "author": "Harrison D, Kennedy J, Nelson P, Quinn A, Thompson F",
+      "date": "2022-04-08",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100147",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 101,
+      "title": "Pharmacological treatment for dementia: mental health",
+      "author": "Peterson M, Stevens T, Baker D, Edwards J, Harrison P",
+      "date": "2024-12-16",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100155",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 102,
+      "title": "Physiotherapy for asthma: mental health",
+      "author": "Davidson B, Graham G, Jenkins M, Mitchell T, Peterson D",
+      "date": "2023-08-24",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100163",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 103,
+      "title": "Alternative medicine for arthritis: mental health",
+      "author": "Lewis K, O'Brien R, Richardson B, Anderson G, Davidson M",
+      "date": "2022-04-04",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100171",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 104,
+      "title": "Pharmacological treatment for depression: mental health",
+      "author": "Thompson W, Campbell E, Foster K, Irving R, Lewis B",
+      "date": "2024-12-12",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100179",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 105,
+      "title": "Physiotherapy for obesity: mental health",
+      "author": "Harrison H, Kennedy N, Nelson W, Quinn E, Thompson K",
+      "date": "2023-08-20",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100187",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 106,
+      "title": "Alternative medicine for hypertension: mental health",
+      "author": "Peterson S, Stevens C, Baker H, Edwards N, Harrison W",
+      "date": "2022-04-28",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100195",
+      "topic": "Mental Health"
+    },
+    {
+      "id": 107,
+      "title": "Psychosocial interventions for self-harm in adults: systematic review",
+      "author": "Hawton K, Witt KG, Taylor Salisbury TL, Arensman E",
+      "date": "2024-04-05",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD012356",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 108,
+      "title": "Interventions for treating oral mucositis for patients with cancer receiving treatment",
+      "author": "Riley P, Glenny AM, Worthington HV, Littlewood A",
+      "date": "2023-07-18",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD001973",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 109,
+      "title": "Compression stockings for preventing deep vein thrombosis in airline passengers",
+      "author": "Clarke MJ, Hopewell S, Juszczak E, Eisinga A",
+      "date": "2023-03-22",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD004002",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 110,
+      "title": "Pharmacological interventions for painful sickle cell vaso-occlusive crises in adults",
+      "author": "Dunlop RJ, Bennett KC, Zempsky WT, Howard RF",
+      "date": "2024-05-15",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD003350",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 111,
+      "title": "Monitoring protocol for sleep disorders: musculoskeletal health",
+      "author": "Baker H, Edwards N, Harrison W",
+      "date": "2023-02-06",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100061",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 112,
+      "title": "Surgical procedure for wound healing: musculoskeletal health",
+      "author": "Jenkins S, Mitchell C, Peterson H",
+      "date": "2022-10-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100069",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 113,
+      "title": "Screening program for osteoporosis: musculoskeletal health",
+      "author": "Richardson F, Anderson L, Davidson S",
+      "date": "2024-06-22",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100077",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 114,
+      "title": "Monitoring protocol for allergies: musculoskeletal health",
+      "author": "Foster P, Irving A, Lewis F",
+      "date": "2023-02-02",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100085",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 115,
+      "title": "Surgical procedure for thyroid disorders: musculoskeletal health",
+      "author": "Nelson D, Quinn J, Thompson P",
+      "date": "2022-10-10",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100093",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 116,
+      "title": "Screening program for kidney disease: musculoskeletal health",
+      "author": "Baker M, Edwards T, Harrison D",
+      "date": "2024-06-18",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100101",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 117,
+      "title": "Monitoring protocol for liver disease: musculoskeletal health",
+      "author": "Jenkins B, Mitchell G, Peterson M",
+      "date": "2023-02-26",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100109",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 118,
+      "title": "Surgical procedure for epilepsy: musculoskeletal health",
+      "author": "Richardson K, Anderson R, Davidson B",
+      "date": "2022-10-06",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100117",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 119,
+      "title": "Screening program for dementia: musculoskeletal health",
+      "author": "Foster W, Irving E, Lewis K",
+      "date": "2024-06-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100125",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 120,
+      "title": "Monitoring protocol for asthma: musculoskeletal health",
+      "author": "Nelson H, Quinn N, Thompson W",
+      "date": "2023-02-22",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100133",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 121,
+      "title": "Surgical procedure for arthritis: musculoskeletal health",
+      "author": "Baker S, Edwards C, Harrison H",
+      "date": "2022-10-02",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100141",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 122,
+      "title": "Screening program for depression: musculoskeletal health",
+      "author": "Jenkins F, Mitchell L, Peterson S",
+      "date": "2024-06-10",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100149",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 123,
+      "title": "Monitoring protocol for obesity: musculoskeletal health",
+      "author": "Richardson P, Anderson A, Davidson F",
+      "date": "2023-02-18",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100157",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 124,
+      "title": "Surgical procedure for hypertension: musculoskeletal health",
+      "author": "Foster D, Irving J, Lewis P",
+      "date": "2022-10-26",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100165",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 125,
+      "title": "Screening program for metabolic syndrome: musculoskeletal health",
+      "author": "Nelson M, Quinn T, Thompson D",
+      "date": "2024-06-06",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100173",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 126,
+      "title": "Monitoring protocol for sleep disorders: musculoskeletal health",
+      "author": "Baker B, Edwards G, Harrison M",
+      "date": "2023-02-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100181",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 127,
+      "title": "Surgical procedure for wound healing: musculoskeletal health",
+      "author": "Jenkins K, Mitchell R, Peterson B",
+      "date": "2022-10-22",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100189",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 128,
+      "title": "Screening program for osteoporosis: musculoskeletal health",
+      "author": "Richardson W, Anderson E, Davidson K",
+      "date": "2024-06-02",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100197",
+      "topic": "Musculoskeletal Health"
+    },
+    {
+      "id": 129,
+      "title": "Interventions for preventing obesity in children: systematic review",
+      "author": "Waters E, de Silva-Sanigorski A, Hall BJ, Brown T",
+      "date": "2023-05-09",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD001871",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 130,
+      "title": "Magnesium supplementation for preventing preterm birth in singleton pregnancies",
+      "author": "Makrides M, Crosby DD, Shepherd E, Crowther CA",
+      "date": "2024-02-06",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD000937",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 131,
+      "title": "Selective serotonin reuptake inhibitors for stroke recovery: systematic review",
+      "author": "Mead GE, Hsieh CF, Lee R, Kutlubaev MA",
+      "date": "2023-10-19",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD009286",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 132,
+      "title": "Psychological therapies for the treatment of anxiety disorders in chronic obstructive pulmonary disease",
+      "author": "Usmani ZA, Carson KV, Cheng JN, Esterman AJ",
+      "date": "2023-04-12",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD010673",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 133,
+      "title": "Iron supplementation for preventing cognitive decline in non-anaemic older adults",
+      "author": "Anand R, Gram IT, Koot HM, Kalland M",
+      "date": "2024-01-24",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD013514",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 134,
+      "title": "Pharmacological interventions for the prevention of bleeding in people undergoing elective hip or knee surgery",
+      "author": "Ker K, Edwards P, Perel P, Shakur H",
+      "date": "2023-09-21",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD003961",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 135,
+      "title": "Workplace interventions for reducing sitting time at work: systematic review",
+      "author": "Shrestha N, Kukkonen-Harjula KT, Verbeek JH, Ijaz S",
+      "date": "2024-04-17",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD010912",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 136,
+      "title": "Glucosamine therapy for treating osteoarthritis: systematic review and meta-analysis",
+      "author": "Runhaar J, Rozendaal RM, van Middelkoop M, Bijlsma JW",
+      "date": "2023-06-28",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD002946",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 137,
+      "title": "Screening program for dementia: pediatric health",
+      "author": "Foster M, Irving T, Lewis D",
+      "date": "2024-06-10",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100065",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 138,
+      "title": "Monitoring protocol for asthma: pediatric health",
+      "author": "Nelson B, Quinn G, Thompson M",
+      "date": "2023-02-18",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100073",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 139,
+      "title": "Surgical procedure for arthritis: pediatric health",
+      "author": "Baker K, Edwards R, Harrison B",
+      "date": "2022-10-26",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100081",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 140,
+      "title": "Screening program for depression: pediatric health",
+      "author": "Jenkins W, Mitchell E, Peterson K",
+      "date": "2024-06-06",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100089",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 141,
+      "title": "Monitoring protocol for obesity: pediatric health",
+      "author": "Richardson H, Anderson N, Davidson W",
+      "date": "2023-02-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100097",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 142,
+      "title": "Surgical procedure for hypertension: pediatric health",
+      "author": "Foster S, Irving C, Lewis H",
+      "date": "2022-10-22",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100105",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 143,
+      "title": "Screening program for metabolic syndrome: pediatric health",
+      "author": "Nelson F, Quinn L, Thompson S",
+      "date": "2024-06-02",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100113",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 144,
+      "title": "Monitoring protocol for sleep disorders: pediatric health",
+      "author": "Baker P, Edwards A, Harrison F",
+      "date": "2023-02-10",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100121",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 145,
+      "title": "Surgical procedure for wound healing: pediatric health",
+      "author": "Jenkins D, Mitchell J, Peterson P",
+      "date": "2022-10-18",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100129",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 146,
+      "title": "Screening program for osteoporosis: pediatric health",
+      "author": "Richardson M, Anderson T, Davidson D",
+      "date": "2024-06-26",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100137",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 147,
+      "title": "Monitoring protocol for allergies: pediatric health",
+      "author": "Foster B, Irving G, Lewis M",
+      "date": "2023-02-06",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100145",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 148,
+      "title": "Surgical procedure for thyroid disorders: pediatric health",
+      "author": "Nelson K, Quinn R, Thompson B",
+      "date": "2022-10-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100153",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 149,
+      "title": "Screening program for kidney disease: pediatric health",
+      "author": "Baker W, Edwards E, Harrison K",
+      "date": "2024-06-22",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100161",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 150,
+      "title": "Monitoring protocol for liver disease: pediatric health",
+      "author": "Jenkins H, Mitchell N, Peterson W",
+      "date": "2023-02-02",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100169",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 151,
+      "title": "Surgical procedure for epilepsy: pediatric health",
+      "author": "Richardson S, Anderson C, Davidson H",
+      "date": "2022-10-10",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100177",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 152,
+      "title": "Screening program for dementia: pediatric health",
+      "author": "Foster F, Irving L, Lewis S",
+      "date": "2024-06-18",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100185",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 153,
+      "title": "Monitoring protocol for asthma: pediatric health",
+      "author": "Nelson P, Quinn A, Thompson F",
+      "date": "2023-02-26",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100193",
+      "topic": "Pediatric Health"
+    },
+    {
+      "id": 154,
+      "title": "Vitamin C for preventing and treating the common cold",
+      "author": "Hemil� H, Chalker E, Douglas B",
+      "date": "2024-02-12",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD000980",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 155,
+      "title": "Carotid endarterectomy for symptomatic carotid stenosis: systematic review",
+      "author": "Rothwell PM, Eliasziw M, Gutnikov SA, Warlow CP",
+      "date": "2023-06-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD001081",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 156,
+      "title": "Breastfeeding education and support for women with twins or higher order multiples",
+      "author": "Whitford HM, Wallis SK, Dowswell T, West HM",
+      "date": "2023-11-08",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD012003",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 157,
+      "title": "Interventions for preventing silent cerebral infarcts in people with sickle cell disease",
+      "author": "Estcourt LJ, Fortin PM, Hopewell S, Trivella M",
+      "date": "2024-01-19",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD012389",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 158,
+      "title": "Early supported discharge services for people with acute stroke",
+      "author": "Fearon P, Langhorne P, Early Supported Discharge Trialists",
+      "date": "2023-08-23",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD000443",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 159,
+      "title": "Psychosocial support for arthritis: respiratory health",
+      "author": "Graham N, Jenkins W, Mitchell E, Peterson K",
+      "date": "2022-07-11",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100066",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 160,
+      "title": "Combination therapy for depression: respiratory health",
+      "author": "O'Brien C, Richardson H, Anderson N, Davidson W",
+      "date": "2024-03-19",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100074",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 161,
+      "title": "Dietary intervention for obesity: respiratory health",
+      "author": "Campbell L, Foster S, Irving C, Lewis H",
+      "date": "2023-11-27",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100082",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 162,
+      "title": "Psychosocial support for hypertension: respiratory health",
+      "author": "Kennedy A, Nelson F, Quinn L, Thompson S",
+      "date": "2022-07-07",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100090",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 163,
+      "title": "Combination therapy for metabolic syndrome: respiratory health",
+      "author": "Stevens J, Baker P, Edwards A, Harrison F",
+      "date": "2024-03-15",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100098",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 164,
+      "title": "Dietary intervention for sleep disorders: respiratory health",
+      "author": "Graham T, Jenkins D, Mitchell J, Peterson P",
+      "date": "2023-11-23",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100106",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 165,
+      "title": "Psychosocial support for wound healing: respiratory health",
+      "author": "O'Brien G, Richardson M, Anderson T, Davidson D",
+      "date": "2022-07-03",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100114",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 166,
+      "title": "Combination therapy for osteoporosis: respiratory health",
+      "author": "Campbell R, Foster B, Irving G, Lewis M",
+      "date": "2024-03-11",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100122",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 167,
+      "title": "Dietary intervention for allergies: respiratory health",
+      "author": "Kennedy E, Nelson K, Quinn R, Thompson B",
+      "date": "2023-11-19",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100130",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 168,
+      "title": "Psychosocial support for thyroid disorders: respiratory health",
+      "author": "Stevens N, Baker W, Edwards E, Harrison K",
+      "date": "2022-07-27",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100138",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 169,
+      "title": "Combination therapy for kidney disease: respiratory health",
+      "author": "Graham C, Jenkins H, Mitchell N, Peterson W",
+      "date": "2024-03-07",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100146",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 170,
+      "title": "Dietary intervention for liver disease: respiratory health",
+      "author": "O'Brien L, Richardson S, Anderson C, Davidson H",
+      "date": "2023-11-15",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100154",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 171,
+      "title": "Psychosocial support for epilepsy: respiratory health",
+      "author": "Campbell A, Foster F, Irving L, Lewis S",
+      "date": "2022-07-23",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100162",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 172,
+      "title": "Combination therapy for dementia: respiratory health",
+      "author": "Kennedy J, Nelson P, Quinn A, Thompson F",
+      "date": "2024-03-03",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100170",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 173,
+      "title": "Dietary intervention for asthma: respiratory health",
+      "author": "Stevens T, Baker D, Edwards J, Harrison P",
+      "date": "2023-11-11",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100178",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 174,
+      "title": "Psychosocial support for arthritis: respiratory health",
+      "author": "Graham G, Jenkins M, Mitchell T, Peterson D",
+      "date": "2022-07-19",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100186",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 175,
+      "title": "Combination therapy for depression: respiratory health",
+      "author": "O'Brien R, Richardson B, Anderson G, Davidson M",
+      "date": "2024-03-27",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100194",
+      "topic": "Respiratory Health"
+    },
+    {
+      "id": 176,
+      "title": "Interventions for treating oral lichen planus: systematic review",
+      "author": "Lodi G, Carrozzo M, Furness S, Thongprasom K",
+      "date": "2023-02-08",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD001168",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 177,
+      "title": "Telephone follow-up for improving adherence to tuberculosis treatment",
+      "author": "Liu Q, Abba K, Alejandria MM, Sinclair D",
+      "date": "2024-03-14",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD010566",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 178,
+      "title": "Physical exercise for people with Parkinson's disease: systematic review and network meta-analysis",
+      "author": "Tomlinson CL, Patel S, Meek C, Herd CP",
+      "date": "2023-11-22",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD012856",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 179,
+      "title": "Honey as a topical treatment for acute and chronic wounds",
+      "author": "Jull AB, Cullum N, Dumville JC, Westby MJ",
+      "date": "2023-08-30",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD005083",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 180,
+      "title": "Antiviral medications for preventing cytomegalovirus disease in solid organ transplant recipients",
+      "author": "Hodson EM, Ladhani M, Webster AC, Strippoli GF",
+      "date": "2024-02-21",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD003774",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 181,
+      "title": "Repetitive transcranial magnetic stimulation for depression: systematic review",
+      "author": "Berlim MT, van den Eynde F, Tovar-Perdomo S, Daskalakis ZJ",
+      "date": "2023-07-05",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD008208",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 182,
+      "title": "Interventions for preventing delirium in hospitalized non-ICU patients",
+      "author": "Siddiqi N, Harrison JK, Clegg A, Teale EA",
+      "date": "2024-05-03",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD005563",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 183,
+      "title": "Spinal manipulative therapy for chronic low-back pain: systematic review",
+      "author": "Rubinstein SM, van Middelkoop M, Assendelft WJ, de Boer MR",
+      "date": "2023-03-29",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD008112",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 184,
+      "title": "Behavioral therapy for metabolic syndrome: women's health",
+      "author": "Irving R, Lewis B",
+      "date": "2024-09-13",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100068",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 185,
+      "title": "Preventive strategy for sleep disorders: women's health",
+      "author": "Quinn E, Thompson K",
+      "date": "2023-05-21",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100076",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 186,
+      "title": "Exercise therapy for wound healing: women's health",
+      "author": "Edwards N, Harrison W",
+      "date": "2022-01-01",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100084",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 187,
+      "title": "Behavioral therapy for osteoporosis: women's health",
+      "author": "Mitchell C, Peterson H",
+      "date": "2024-09-09",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100092",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 188,
+      "title": "Preventive strategy for allergies: women's health",
+      "author": "Anderson L, Davidson S",
+      "date": "2023-05-17",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100100",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 189,
+      "title": "Exercise therapy for thyroid disorders: women's health",
+      "author": "Irving A, Lewis F",
+      "date": "2022-01-25",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100108",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 190,
+      "title": "Behavioral therapy for kidney disease: women's health",
+      "author": "Quinn J, Thompson P",
+      "date": "2024-09-05",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100116",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 191,
+      "title": "Preventive strategy for liver disease: women's health",
+      "author": "Edwards T, Harrison D",
+      "date": "2023-05-13",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100124",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 192,
+      "title": "Exercise therapy for epilepsy: women's health",
+      "author": "Mitchell G, Peterson M",
+      "date": "2022-01-21",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100132",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 193,
+      "title": "Behavioral therapy for dementia: women's health",
+      "author": "Anderson R, Davidson B",
+      "date": "2024-09-01",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100140",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 194,
+      "title": "Preventive strategy for asthma: women's health",
+      "author": "Irving E, Lewis K",
+      "date": "2023-05-09",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100148",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 195,
+      "title": "Exercise therapy for arthritis: women's health",
+      "author": "Quinn N, Thompson W",
+      "date": "2022-01-17",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100156",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 196,
+      "title": "Behavioral therapy for depression: women's health",
+      "author": "Edwards C, Harrison H",
+      "date": "2024-09-25",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100164",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 197,
+      "title": "Preventive strategy for obesity: women's health",
+      "author": "Mitchell L, Peterson S",
+      "date": "2023-05-05",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100172",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 198,
+      "title": "Exercise therapy for hypertension: women's health",
+      "author": "Anderson A, Davidson F",
+      "date": "2022-01-13",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100180",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 199,
+      "title": "Behavioral therapy for metabolic syndrome: women's health",
+      "author": "Irving J, Lewis P",
+      "date": "2024-09-21",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100188",
+      "topic": "Women's Health"
+    },
+    {
+      "id": 200,
+      "title": "Preventive strategy for sleep disorders: women's health",
+      "author": "Quinn T, Thompson D",
+      "date": "2023-05-01",
+      "url": "https://scrape.iseek.com/articles/10.1002/14651858.CD100196",
+      "topic": "Women's Health"
+    }
+  ]
+}
